@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Craftsmanship/text",
+  "ref": "feed/Craftsmanship/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "d2fbaf9ffef7c02e9d706567e1dbfc2e0df537475c8767163f4d585c6acf0c53",
   "manifest_digest": "d54a96194ea22b9d2d4cdeed22ad6a8a2167a8617dfaa7a047f41a3cd805ba10",

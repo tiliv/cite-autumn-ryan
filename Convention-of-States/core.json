@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Convention-of-States/text",
+  "ref": "feed/Convention-of-States/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "596490a84d1e2ec22fe375e15b3a01b5be65897c3a958b1ff609257eac50226e",
   "manifest_digest": "fcd0ae6ed8c17c87de1037aa4b15f7ab161a6fd0960d75f571a1541ea8586d1d",

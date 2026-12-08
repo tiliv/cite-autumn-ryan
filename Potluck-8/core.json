@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Potluck-8/text",
+  "ref": "feed/Potluck-8/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "b79a10c10e3c60127f665929a0841ba5016373b3ea6b98afabea1cc8dd26f054",
   "manifest_digest": "d65049b3e137d50beff9e7fbd9b60893b053521c6b9ced69b571760157f9f1b6",

@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Value-of-Games/text",
+  "ref": "feed/Value-of-Games/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "fb396765c450baa2b664336c6772fdab11ebd8cd9aeaf4805ff6327c71e4f48c",
   "manifest_digest": "6d46c7890239cd8ce69a9fa36dfa1cb72839583b320ad5d7026d9c363ba6884f",

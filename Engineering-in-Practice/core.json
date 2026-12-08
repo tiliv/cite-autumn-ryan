@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Engineering-in-Practice/text",
+  "ref": "feed/Engineering-in-Practice/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "09220f8ca81944a1f8dfd3c534a9fe259dff07d32fd4ca27e8343fc7c8492c7d",
   "manifest_digest": "faf8f931202e550d50dea95466665895857900b2cc9fd29b7e80458e9b143c23",

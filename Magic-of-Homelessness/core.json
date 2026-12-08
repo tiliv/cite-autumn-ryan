@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Magic-of-Homelessness/text",
+  "ref": "feed/Magic-of-Homelessness/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "dc60b15f00992d1fd840f7cb02ae92438636a1a78cba759f698d5c5ba604a825",
   "manifest_digest": "aae107e89f18d34407901fb9b04226ba30b3e65ddb6873d70a37949e24ec69c1",

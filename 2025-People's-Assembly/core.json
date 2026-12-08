@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/2025-People's-Assembly/text",
+  "ref": "feed/2025-People's-Assembly/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "cc707656f932404a3e798c06cfe9c05b05c84eaf7160d80a78053ac7460052d1",
   "manifest_digest": "6524a87005dec22d5c8e2abe864ace746048d1947e727f7da35ca6f92956e64f",

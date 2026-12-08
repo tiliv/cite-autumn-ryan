@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Indiscriminate-Advertising/text",
+  "ref": "feed/Indiscriminate-Advertising/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "92d9f8d50d35f8428b3ff2e0a828ab971e23ee0057fa7d7f88ea1af9a3ff04e9",
   "manifest_digest": "5163fabfdf5ec5c8a7a5070164ba54dd4b75863f158f3a2440c84df2bc5b7d33",

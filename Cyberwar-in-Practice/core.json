@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Cyberwar-in-Practice/text",
+  "ref": "feed/Cyberwar-in-Practice/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "f161c6eefeccda416e52c70f59bdb2ff7fd4441b2812d3880a93ea6d3734bc9b",
   "manifest_digest": "f470d16e14745255297906c6bd809150aa9b6003160e1e265ca9181823d2893f",

@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Dis-ConnectingColorado/text",
+  "ref": "feed/Dis-ConnectingColorado/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "c787a09ea73f14c7e78221b9989639030a7a5586928dd884b2353f3533751d02",
   "manifest_digest": "7489565baedf8787895e75eedcca57ab881c79d35773a93ae149673930f318f9",

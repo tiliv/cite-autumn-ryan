@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Trusted-Sources/text",
+  "ref": "feed/Trusted-Sources/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "5b4feb24a8f11ef3789b1f827f3183f4a7684026137de805d0c4f89ccadb945a",
   "manifest_digest": "5961848ca59c1c04ae0d756224aea3aec04312bdbde996db9d14d9757df05d5c",

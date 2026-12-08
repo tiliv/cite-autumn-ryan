@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Surveillance-Infestation/text",
+  "ref": "feed/Surveillance-Infestation/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "583b2fcf7aeda7f63cb132f9451479f2db1e60c18e886e2808088968509cc4a7",
   "manifest_digest": "aae04eac56e740bb1361a434753cd7dbc9063d60336a0dd292f26492bf2291b7",

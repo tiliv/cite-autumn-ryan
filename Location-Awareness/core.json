@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Location-Awareness/text",
+  "ref": "feed/Location-Awareness/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "595552f6e5158b99d74d53335f77788f1ecfd10207ce6023b34d03c88b3f4ded",
   "manifest_digest": "65609a14f3bfd6cf4d9c92c3465f1b1c942ec55d5c00f1d126151fdafad6fb59",

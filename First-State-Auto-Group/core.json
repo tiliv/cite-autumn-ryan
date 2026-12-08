@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/First-State-Auto-Group/text",
+  "ref": "feed/First-State-Auto-Group/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "91d4ba4bc3e4f7dd3efe586d1f91564cb6ecfeeb1d70323ae52a3a4ab258c97c",
   "manifest_digest": "6e283b1f6b913375f460772f05c64d94adfdfd580d91d51ed9b8d515591514c2",

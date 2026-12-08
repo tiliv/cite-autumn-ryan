@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Colorado-State-Defense-Force/text",
+  "ref": "feed/Colorado-State-Defense-Force/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "754ad5f6434cc8b5394d8bf803e1a7f26af5ccf990c36fe6a3665b256e7ccb02",
   "manifest_digest": "2b2672f78ff8a46a8e5878f06df1ea5774d65b4689856aefb8816269c7f56a59",

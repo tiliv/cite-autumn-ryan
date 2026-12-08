@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Love-An-Artist/text",
+  "ref": "feed/Love-An-Artist/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "61377bb7abc37761fce7cd5641e4c3d5d7b76f74bafe9e858f51ca0504601df9",
   "manifest_digest": "00f995986be8aca3445860cd1dfc5843d7c7fda0d01104cf2c648c14b8b0abe6",

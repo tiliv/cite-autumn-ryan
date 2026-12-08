@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Naked-Authoritarianism/text",
+  "ref": "feed/Naked-Authoritarianism/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "9dfab06fda18c8ea8369563872e244df12b54bf749c5d0b36e4a596a9e161079",
   "manifest_digest": "3a9d3c1931cdbe00007c1a96feee8fce28379b045689eb91a9791f6c4fc0bf9c",

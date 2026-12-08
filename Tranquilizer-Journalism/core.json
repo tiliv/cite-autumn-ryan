@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Tranquilizer-Journalism/text",
+  "ref": "feed/Tranquilizer-Journalism/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "41c6a1da0e711ef4367650dd13a4fecce780330a508450c28e4f0849aa5a9013",
   "manifest_digest": "c52bc5f139bce67df3c64dbf209902828a8d6e1f0da54354fa09ed68879e86f2",

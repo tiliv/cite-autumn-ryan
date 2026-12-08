@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/The-Thesis/text",
+  "ref": "feed/The-Thesis/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "2b32a7d70233080d4906b2e5033580418a67017175cf8b9d12f25cad7d4bb18a",
   "manifest_digest": "2a12a1020d253ee232a6e22746667a9f5db0c1fc92436c07d0516cc7beed8b9d",

@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Harm-of-AI/text",
+  "ref": "feed/Harm-of-AI/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "f5db7ed06dc64b6db2311fc2ac32fa95e307426698e1d1a0a25bcf1e0fa70e02",
   "manifest_digest": "6be69fa2756d4b3a0755e448b123530645cf5439034dae93df3ddfdd05e5f71e",

@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Momentary/text",
+  "ref": "feed/Momentary/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "1c6c4328f3383870f36324f3a79d8dfdb9b291389dcc6b999d56a340d0efd6c1",
   "manifest_digest": "e7ef7cfd7427e60e88baeec7c4f26dcbcbf9223a0ad31ebe2415aeffd58bf116",

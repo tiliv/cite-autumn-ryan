@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Halfway-Authority/text",
+  "ref": "feed/Halfway-Authority/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "418f0414656af702654a3667ee5a701cf80f9832efdb339454b5c931c747195b",
   "manifest_digest": "62c856d3d1bc8beee7d1b28ace6ad529c2c6a535c741d8fdbaee8e176e92a7df",

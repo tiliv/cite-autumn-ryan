@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Space-Force/text",
+  "ref": "feed/Space-Force/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "88de247a11203aa29ae80c1bca80b7150b09b8b319d005af999acbb9c901222f",
   "manifest_digest": "fd8df7e64295355731ff89adab589afcb1dcd2a1b9ae643b1c1b29a8e51c20b3",
