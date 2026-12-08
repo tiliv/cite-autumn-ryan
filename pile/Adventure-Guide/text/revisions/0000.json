@@ -1,0 +1,19 @@
+{
+ "schema": "core.revision/v1",
+ "source": "pile/Adventure-Guide/text",
+ "grid": {
+  "min": 48,
+  "avg": 128,
+  "max": 384,
+  "para": true
+ },
+ "pad": 32,
+ "blocks": [
+  "sha256:b6c7bc82bf2f38c5db215861aa4c9538d23308f0a6290251250592ba332f9df8",
+  "sha256:2e80b81ca7ae564509483e6ea6a9dbc5ee33b0668ca505012d74f4a794fea2c2",
+  "sha256:67c8dfa66a6fd453a5b50f216b550b0cd9623ab42fd55406afbc50b7c2c34fcf",
+  "sha256:943f59a035546274a058de262b70ec790983e9a03dc177a8740aefcb31179e1e",
+  "sha256:ac39bcd83c16a21f92f67b944219b381959a45f2d49a1eaac186141f01c57f0a",
+  "sha256:d28c29f45dee892275699bc664579a215a84b4906c1e9208147d4257a22729e0"
+ ]
+}
