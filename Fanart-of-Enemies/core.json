@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Fanart-of-Enemies/text",
+  "ref": "feed/Fanart-of-Enemies/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "5f0872e9c7dabe77f87aeb85cab38aaccc9c4c6379b89dc5e5cdbd2aa799b88e",
   "manifest_digest": "f5034f75b7e61a12066f1a8b6b40fa36319dbd4554b278ee74a2da07c88e2493",

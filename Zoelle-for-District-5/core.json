@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Zoelle-for-District-5/text",
+  "ref": "feed/Zoelle-for-District-5/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "e316f046c549acdd4a3fc92801e5dd96edad6098cd559e62a19b232a6ec447ed",
   "manifest_digest": "6636018b005a495a426f3216a91c7c232274d8dcde81b4662cf1e8c1a041a200",

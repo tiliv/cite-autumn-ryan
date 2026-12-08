@@ -1,19 +1,19 @@
-# This journal is also a data pile. Each piece's text is sealed in this repository, on main, under
-# pile/<Piece>/text/: a data-pile drop inbox (inbox/manifest.json, signed; inbox/<hash>.enc, one block per
+# This journal is also a data pile. Each piece's text is sealed in this repository on a branch of its own,
+# feed/<Piece>/text: a data-pile drop inbox (inbox/manifest.json, signed; inbox/<hash>.enc, one block per
 # chunk; inbox/<hash>.kage, each block's key wrapped to the owner) and revisions/, the ordered block hashes
-# of each version. <Piece>/core.json publishes the keys of the version that is published, so anyone can open
-# the pile and check that <Piece>/index.md is exactly what was sealed. Addresses are paths in this
-# repository; whoever reads them chooses where to fetch from.
+# of each version. main is the clean face: this file, keys/, and <Piece>/core.json, which publishes the keys
+# of the version that is published, so anyone can open the pile and check that <Piece>/index.md is exactly
+# what was sealed. Addresses are (ref, path) pairs; whoever reads them chooses where to fetch from.
 #
 # The signer and recipient below are STAGING keys. Replacing them re-signs every manifest and re-wraps every
 # key; no block, hash or published key changes.
 schema: core.pile/v1
-layout: folded      # every source is a directory on this branch, not a branch of its own
+layout: branches    # every source is a branch of its own; the encrypted log never sits on main
 age_recipient: "age15dzwx5hl8a094nl3hwvladplnf0whj0l8j92svz23qaecd8rv93qqpsa73"
 signer: "SHA256:zrw/wMV7Kieq+XAX3eXi/jmra7pmF6UnghXsCn5njbs"
 sources:
-  text: "pile/<Piece>/text"
-  exhibit: "pile/<Piece>/exhibit/<slug>"   # none yet: images wait for their own decision
+  text: "feed/<Piece>/text"
+  exhibit: "feed/<Piece>/exhibit/<slug>"   # none yet: images wait for their own decision
 grid: { min: 48, avg: 128, max: 384 }
 pad: 32
 pieces:

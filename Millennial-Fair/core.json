@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Millennial-Fair/text",
+  "ref": "feed/Millennial-Fair/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "ad518cf44278eed3ef21c50cb3f4f95e5fdd24306f8059fded1489cb5a66b703",
   "manifest_digest": "f02c2cf53b51b6f2ebe2b3d88fdf4982471eccc76103c4d1ba28bb1b5c7fff5c",

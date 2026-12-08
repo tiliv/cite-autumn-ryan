@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/nerd-nite-s2025e10/text",
+  "ref": "feed/nerd-nite-s2025e10/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "6c9cf3ec35e0cc7146198c2454ac958382b679939ef75627193d45fd8e393ae7",
   "manifest_digest": "a34c28b6b06d4c7f25258210aaa336decd30a5bc957bb12e5da0ab39881b28cc",

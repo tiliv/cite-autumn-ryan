@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Adventure-Guide/text",
+  "ref": "feed/Adventure-Guide/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "874f9b33acdf2578b993372f39c6e3b00ca09dfb15463307ca49750771b8fba8",
   "manifest_digest": "920d24fe2f490de22739699ed619688f6b20e47d9d218c4c1a98340bf22bf6c2",

@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Hierarchy-of-Concerns/text",
+  "ref": "feed/Hierarchy-of-Concerns/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "dd11b6dc35d66ff053f773b12b79fdc0e0c134588397bafc4b7eb41e03aa625c",
   "manifest_digest": "e50230d5d1bd47bbad7a0f9bc1d0d1a175116c743330042ef84a73b91cf3fa89",

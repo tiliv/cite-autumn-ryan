@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/precision-security/text",
+  "ref": "feed/precision-security/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "3c7753a68c49be8dfaf2779d9ed01d45ba4013024a7229e4a178b0cccb03c9d7",
   "manifest_digest": "6659e6513ea79bdd88a91afc1ac423a24f469c0a11e57aa31f8a7b35fd6dfc02",

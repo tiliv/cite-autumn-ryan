@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Halfway-Democracy/text",
+  "ref": "feed/Halfway-Democracy/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "b8c2649edc2bff3f04dc06176605bf5cc8987607bd7d6997877209ce475de931",
   "manifest_digest": "d16a6565cae64614d6c1c507ba93c58d81dc38dc64d8cc419fa093b2c5caa5e9",

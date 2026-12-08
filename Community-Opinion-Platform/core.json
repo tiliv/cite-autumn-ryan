@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Community-Opinion-Platform/text",
+  "ref": "feed/Community-Opinion-Platform/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "3f224708ea280b22b23565353e00a55425901d3ab572b9bcd50d8b9c547183b4",
   "manifest_digest": "d1bbd63c1ecf14eb6351494ed9b599128f9aabaa80b0c20c88a6c519af1674f9",

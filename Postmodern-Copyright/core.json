@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Postmodern-Copyright/text",
+  "ref": "feed/Postmodern-Copyright/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "abe2e0a932d9b3ed1e88294395340f58ed812596ff33ba9073b6f7537a6094de",
   "manifest_digest": "38991f4742dec17bb00aeb475e2dee00a7db166ab21fad52c118ce7cb6b9894c",

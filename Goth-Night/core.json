@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Goth-Night/text",
+  "ref": "feed/Goth-Night/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "c730dba21838c302587eee963f78ea53970d0f536711eea848a34fd7fa3eec1f",
   "manifest_digest": "e04e7b6d5e7ef9ff8d29961888023be42fd8d680b47b16e431a5632d9509d24e",

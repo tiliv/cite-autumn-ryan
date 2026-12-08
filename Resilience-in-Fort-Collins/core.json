@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Resilience-in-Fort-Collins/text",
+  "ref": "feed/Resilience-in-Fort-Collins/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "9f15ae4bf2cc6f2ac502832894817660ae0260f1a83f72500ef46520675cc196",
   "manifest_digest": "80a2ca418e0f71a4c70ee7779ce5d623c213e3946e35445d543ee0fa716b5ffb",

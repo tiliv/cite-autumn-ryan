@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Senate-District-15/text",
+  "ref": "feed/Senate-District-15/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "ac5967f299976e09245d5a2c2a41768d24e6a5d47a0c71093f0d2d1593763b9e",
   "manifest_digest": "c045154cc70ae10140970a809fdba2f44fd26985f47ca1595f02d8f3565517fe",

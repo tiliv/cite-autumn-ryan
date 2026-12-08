@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/TEKsystems/text",
+  "ref": "feed/TEKsystems/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "f18010867d2d38581708c693ebd9271c462400d345f1420ae2eb926b2a89aa73",
   "manifest_digest": "46f6ecb79b4fe1f5fe05edc3890a2824339ce9bfbcb2849108e7ba2e729bee41",

@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/Customer-Support/text",
+  "ref": "feed/Customer-Support/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "ba99495f2eacb5c8afb80634d7dc9f4f48a611939282df522d71c595c25e2f92",
   "manifest_digest": "80692f1f4e5530fc54a3d58db0671b5ac9b4e87c7ae0732b59b9fb821c0de185",

@@ -1,7 +1,7 @@
 {
  "schema": "core/v1",
  "text": {
-  "ref": "pile/EY-Oct-14-Presentation/text",
+  "ref": "feed/EY-Oct-14-Presentation/text",
   "revision": "revisions/0000.json",
   "revision_sha256": "dedb2d06a3c065e992817d088993b3b9f8c8c955aa1c98dacf22c1829e0641b2",
   "manifest_digest": "fc4cba1e78e387894de432a09b824295893435f8f2017023599d1af1be8a6db7",
