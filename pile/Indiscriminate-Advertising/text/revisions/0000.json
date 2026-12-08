@@ -1,0 +1,18 @@
+{
+ "schema": "core.revision/v1",
+ "source": "pile/Indiscriminate-Advertising/text",
+ "grid": {
+  "min": 48,
+  "avg": 128,
+  "max": 384,
+  "para": true
+ },
+ "pad": 32,
+ "blocks": [
+  "sha256:6941e461a71239342cd391f3ee1267f9a06a7e87c07a50bdf63004095f358766",
+  "sha256:d7b0b1156930dcd1170a55bb7621d2b9a95d87595f35a468ac05c748127d16c5",
+  "sha256:3a2766dc5ed89042f86464fdc9fa15a7f563fa70181e34ad73bcfa560c584b9e",
+  "sha256:569fd938a1e09515fd6bd7453b74f8ebf5d147a2d4a1753a51b59681446fba3a",
+  "sha256:79963c66d974d70d0d5e5e4fa4c88d2892c68875b4a5366f54897415e3cbd84c"
+ ]
+}
